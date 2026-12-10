@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "seo-audit": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/seo-audit/SKILL.md",
+      "computedHash": "709121651a52cfe0a942494f4bb35e1afce355720dd5a09f5ec7d222f059ba00"
+    }
+  }
+}
