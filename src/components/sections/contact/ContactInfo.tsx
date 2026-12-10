@@ -56,7 +56,8 @@ export default function ContactInfo({ lang, labels, logoAlt }: ContactInfoProps)
       <SocialItem icon="instagram" handle={contact.instagram} />
 
       <a
-        href={`/docs/brochure-${lang}.pdf`}
+        // shortcut: solo existe el brochure en español; usar brochure-${lang}.pdf cuando estén las otras versiones
+        href="/docs/brochure-es.pdf"
         download
         className="mt-[22px] block w-full rounded-[10px] bg-white px-[22px] py-3.5 text-center font-display text-[13px] text-night md:mt-5 md:inline-block md:w-auto"
       >
