@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "title": "5D Ingeniería",
+    "description": "Engineering, architecture and technology for the integral development of projects."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "clients": "Clients",
+    "contact": "Contact",
+    "quote": "Request a quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "logoAlt": "Cinco D Ingeniería"
+  },
+  "servicePage": {
+    "previous": "← PREVIOUS",
+    "next": "NEXT →"
+  },
+  "services": {
+    "bim": {
+      "title": "BIM Methodology and Digital Project Management",
+      "short": "BIM Methodology",
+      "items": [
+        { "title": "BIM modeling and coordination", "text": "Applied to civil works, architecture and urban planning projects, integrating technical information and the different disciplines to optimize their development and execution." },
+        { "title": "Digital Twins", "text": "We integrate BIM models and technical information to represent and monitor infrastructure, from design through occupancy and maintenance." },
+        { "title": "Quantity takeoff and budgeting", "text": "Quantification of materials, surfaces, components and building elements linked to the BIM model." },
+        { "title": "MEP systems design", "text": "Routing, systems coordination, element sizing and functional resolution of building services." },
+        { "title": "Clash detection and resolution", "text": "Interdisciplinary coordination of BIM models to identify and resolve conflicts before construction." },
+        { "title": "Technical documentation and drawings", "text": "Production of plans, sections, elevations, construction details and technical specifications." },
+        { "title": "VR – Virtual Reality", "text": "Visualization of BIM models that lets us explore spaces and evaluate solutions before they are built." }
+      ]
+    },
+    "structural-design": {
+      "title": "Structural Design and Calculation",
+      "short": "Structural Calculation",
+      "items": [
+        { "title": "Structural design and analysis", "text": "Development and design of structural systems. Analysis of loads, stability and structural behavior to ensure safety and construction efficiency." },
+        { "title": "Calculation and sizing", "text": "Sizing and verification of structural elements based on code criteria and load analysis." },
+        { "title": "Reinforcement design", "text": "Calculation and layout of reinforcement for reinforced concrete elements. Definition of bar diameters, spacing and construction details." },
+        { "title": "Documentation and reinforcement drawings", "text": "Preparation of technical documentation for building the structures." },
+        { "title": "Foundation design", "text": "Analysis and design of foundation systems according to soil characteristics and structural loads." }
+      ]
+    },
+    "architecture": {
+      "title": "Architecture, Interior Design and Urban Planning",
+      "short": "Architecture and Urban Planning",
+      "items": [
+        { "title": "Architectural design and documentation", "text": "Project design and preparation of the documentation needed for construction: plans, sections, elevations, construction details and technical specifications." },
+        { "title": "Indoor and outdoor furniture design", "text": "Definition of dimensions, placement and suitable materials for the project." },
+        { "title": "Window and door design", "text": "Definition of types, opening systems, materials and schedules." },
+        { "title": "Selection of materials, cladding and finishes", "text": "Advice on and selection of technical, aesthetic and functional solutions for interiors and exteriors." },
+        { "title": "Selection of fixtures, faucets and equipment", "text": "Evaluation of technical characteristics, performance and functionality for the different spaces of the project." },
+        { "title": "Integral building services design", "text": "Functional and technical coordination of the project's building services." },
+        { "title": "Lighting design", "text": "Selection of luminaires considering functional, technical and aesthetic criteria." },
+        { "title": "Outdoor space design", "text": "Design and planning of green areas and transition spaces." },
+        { "title": "Urban and public space design", "text": "Development of urban proposals, circulation, rest areas, street furniture, accessibility and territorial integration." }
+      ]
+    },
+    "materials-lab": {
+      "title": "Laboratory and Materials Technology",
+      "short": "Laboratory",
+      "items": [
+        { "title": "Concrete technology", "text": "Mix design, specimen testing, statistical strength control and on-site sampling." },
+        { "title": "Soil mechanics", "text": "Geotechnical studies, SPT tests, in-situ sampling, soil classification and water table." },
+        { "title": "Asphalt laboratory", "text": "Design and control of mixes and aggregates, core extraction and testing." }
+      ]
+    },
+    "surveying": {
+      "title": "Surveying",
+      "short": "Surveying",
+      "items": [
+        { "title": "Construction surveying", "text": "Setting out of elements and verification of elevations and levels to ensure the project is built correctly." },
+        { "title": "Field utility detection with ground-penetrating radar", "text": "Survey and detection of elements using GPR technology to plan safe and precise interventions." },
+        { "title": "Surveys and leveling", "text": "Collection of planimetric and altimetric terrain data. Determination of coordinates, elevations and level differences for project development." },
+        { "title": "Topographic maps", "text": "Graphic documentation of the terrain with its planimetric and altimetric features, boundaries, levels and existing elements." },
+        { "title": "Photogrammetric surveys, orthomosaics and digital elevation models", "text": "Capture and processing of aerial images to produce georeferenced orthomosaics and digital terrain models." },
+        { "title": "Volume calculation", "text": "Determination of soil volumes, excavations, fills and earthworks using digital models." },
+        { "title": "Construction progress measurement", "text": "Tracking and quantification of physical construction progress." }
+      ]
+    },
+    "geotechnics": {
+      "title": "Geotechnics and Geology",
+      "short": "Geotechnics and Geology",
+      "items": [
+        { "title": "Geotechnical studies", "text": "Geotechnical studies for civil and road works." },
+        { "title": "Standard Penetration Tests (SPT)", "text": "Characterization of soil strength and stratigraphy." },
+        { "title": "Dynamic Cone Penetration test (DCP)", "text": "In-situ evaluation of ground bearing capacity and uniformity." },
+        { "title": "Soil stratigraphic profile", "text": "Representation and interpretation of the different ground strata." },
+        { "title": "Geomorphological and geological maps", "text": "Analysis and interpretation of the geological and geomorphological features of the territory." },
+        { "title": "Land use maps", "text": "Analysis and cartographic representation of land use and occupation." },
+        { "title": "River evolution and watercourse dynamics", "text": "Hydrological, geomorphological and territorial analysis." },
+        { "title": "Interpretation of technical reports", "text": "Interpretation and analysis of geology, mining and oil reports." },
+        { "title": "Hydrogeological studies", "text": "Evaluation of the characteristics and behavior of groundwater." }
+      ]
+    },
+    "environment": {
+      "title": "Environment",
+      "short": "Environment",
+      "items": [
+        { "title": "Environmental impact assessment (EIA)", "text": "Identification and assessment of the impacts associated with projects and works." },
+        { "title": "Environmental and Social Management Plans (ESMP)", "text": "Definition of management measures, programs and procedures." },
+        { "title": "Carbon footprint calculation", "text": "Measurement and analysis of greenhouse gas emissions." },
+        { "title": "Environmental monitoring of works", "text": "Technical monitoring of environmental performance during construction." },
+        { "title": "Environmental training programs", "text": "Training and awareness for work teams." },
+        { "title": "Geographic information systems", "text": "Mapping, photo-interpretation and use of GIS tools." },
+        { "title": "Wildfire analysis", "text": "Assessment of fire occurrence and severity." },
+        { "title": "Energy efficiency", "text": "Planning of measures to optimize energy consumption." },
+        { "title": "Waste management", "text": "Separate waste management with social inclusion." },
+        { "title": "Multi-criteria analysis", "text": "Integrated assessment of environmental, social and territorial variables." }
+      ]
+    },
+    "socioeconomic-studies": {
+      "title": "Socioeconomic Studies",
+      "short": "Socioeconomic Studies",
+      "items": [
+        { "title": "Social participation and resettlement processes", "text": "Design and support of social participation processes." },
+        { "title": "Participatory workshops and focus groups", "text": "Spaces for listening, exchange and collective construction." },
+        { "title": "Gender and diversity perspective", "text": "Mainstreaming of gender, diversity and inclusion approaches." },
+        { "title": "Sociocultural analysis", "text": "Territorial reading and assessment of social contexts." },
+        { "title": "Monitoring and ex-post evaluations", "text": "Monitoring and evaluation of project results and impacts." },
+        { "title": "Impact and outcome indicators", "text": "Formulation of indicators to measure performance." },
+        { "title": "Institutional strengthening", "text": "Development of capacities, tools and management processes." }
+      ]
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Engineering, architecture and technology for the integral development of projects.",
+      "servicesCta": "Our services",
+      "projectsCta": "View projects",
+      "stats": [
+        "projects and works completed",
+        "companies and agencies have trusted us",
+        "provinces with our own works",
+        "areas of expertise"
+      ]
+    },
+    "about": {
+      "title": "About us",
+      "paragraphs": [
+        "We are a multidisciplinary team of professionals that combines **engineering, architecture and technological innovation**, adopting new working methods and advanced tools to deliver efficient, high-quality solutions.",
+        "We focus on developing projects by applying technical knowledge, professional experience and **standardized work processes**, adapted to the needs of each project.",
+        "We offer a comprehensive service that combines resource optimization, **BIM methodology**, specialized studies and digital technologies, promoting continuous improvement and care for the environment.",
+        "We provide **integral solutions** to companies, provinces, municipalities and public agencies."
+      ],
+      "photoAlt": "Offices, technology and site work at Cinco D Ingeniería"
+    },
+    "technology": {
+      "title": "We implement BIM and digital technologies",
+      "paragraphs": [
+        "We apply **BIM (Building Information Modeling)** methodology to engineering, architecture and infrastructure projects.",
+        "We integrate technology, technical knowledge and different disciplines to approach each project in a coordinated way, from the early design stages through to construction.",
+        "Through digital modeling and digital twins we optimize processes, improve coordination and anticipate potential clashes.",
+        "We integrate BIM models and GPS, drone and ground-penetrating radar surveys into **3D machine guidance systems**."
+      ]
+    },
+    "specialties": {
+      "title": "We specialize in",
+      "areas": [
+        {
+          "title": "STUDIES AND CONSULTING",
+          "items": ["Technical advice", "Cost and budget studies", "Economic feasibility", "Environmental impact studies", "Tender specifications", "Soil studies"]
+        },
+        { "title": "PROJECTS AND DOCUMENTATION", "items": ["Detailed design projects", "Project review"] },
+        { "title": "CONSTRUCTION MANAGEMENT", "items": ["Construction management", "Construction inspection"] },
+        {
+          "title": "TECHNOLOGY AND INNOVATION",
+          "items": ["BIM implementation", "3D modeling", "Digital twins", "Construction technologies"]
+        }
+      ]
+    },
+    "featured": { "title": "Featured projects", "viewAll": "View all projects" },
+    "clients": { "title": "Our clients" }
+  },
+  "projects": {
+    "title": "Our projects",
+    "doneTab": "COMPLETED PROJECTS",
+    "otherTab": "OTHER WORKS",
+    "worksCount": "{count} WORKS",
+    "otherWorks": [
+      {
+        "title": "SURVEYS",
+        "items": [
+          "Topographic survey, Sewer Network Works, Carlos Spegazzini, Ezeiza District, Buenos Aires Province – AySA.",
+          "Survey of the Wastewater Treatment Plant, City of Chascomús – DIPAC.",
+          "Survey of Parque Bicentenario and Plaza Eucaliptus, San Martín, Buenos Aires Province – ComiRec (Reconquista River Basin Committee).",
+          "Survey of Provincial Route No. 20, 20 km long, La Viruta – School 19 – Don Cipriano Railway Station section, Buenos Aires Province – Buenos Aires Province Highway Department.",
+          "Survey of Provincial Route No. 20, 15 km long, RP No. 36 – La Viruta section, Buenos Aires Province – Buenos Aires Province Highway Department.",
+          "Survey of Provincial Route No. 16, RP No. 6 – School 7 section, and Road 100-03, RP No. 6 – Road 100-02 section, 16 km long, Buenos Aires Province – Buenos Aires Province Highway Department.",
+          "Survey of Provincial Route No. 31, Buenos Aires Province, 22 km long, San Antonio de Areco – Carmen de Areco boundary section – Buenos Aires Province Highway Department.",
+          "Survey of Rural Road 129-02, 4 km long, RP No. 16 – Esteban Echeverría boundary section – Buenos Aires Province Highway Department.",
+          "Survey of Rural Road 013-01, 20 km long, RP No. 215 – RP No. 2 section – Buenos Aires Province Highway Department.",
+          "Survey of Laguna de Ranchos, 4 km long – Buenos Aires Province Highway Department.",
+          "Survey of the University Train, City of La Plata, Buenos Aires Province – ADIF.",
+          "Survey of a housing neighborhood, Guernica, Buenos Aires Province.",
+          "Survey of Cantera 3 Espigas, Luján, Buenos Aires Province."
+        ]
+      },
+      {
+        "title": "INSPECTIONS",
+        "items": [
+          "Inspection of Calle Colombia, Municipality of Chascomús, Buenos Aires Province.",
+          "Inspection of the Main Sewer Network, City of Chascomús, Buenos Aires Province – Municipality of Chascomús."
+        ]
+      },
+      {
+        "title": "LABORATORY",
+        "items": [
+          "Laboratory services, Costanera Vicente López Project, Buenos Aires Province.",
+          "Non-destructive concrete testing, multi-family residential building – Playa Construcciones S.A.",
+          "Soil studies, residential developments in the City of La Plata.",
+          "Concrete technology services for concrete plants.",
+          "Quality control, National Route No. 3 – RP No. 21 overpass – RP No. 6 junction."
+        ]
+      },
+      {
+        "title": "SOCIAL AND ENVIRONMENTAL",
+        "items": [
+          "Carbon Footprint measurement and balance, oil camps, Añelo, Neuquén Province.",
+          "Gender, ethics and integrity, Río Colorado Aqueduct Works and complementary works north of Santa Rosa, La Pampa.",
+          "Gender mainstreaming on site and transparency and integrity in public works, Middle Section of the Luján River Adaptation Works."
+        ]
+      },
+      {
+        "title": "PROJECTS",
+        "items": [
+          "Provincial Route No. 20 Project, La Viruta – Provincial Route No. 36 section.",
+          "Aeroclub Project, City of Chascomús, Buenos Aires Province.",
+          "Integral Stormwater Project, Estadio Monumental.",
+          "Collaboration, Santa Fe – Córdoba Interprovincial Aqueduct.",
+          "Collaboration, Coronda Aqueduct Treatment Plant.",
+          "Integral Stormwater Project, River Camp."
+        ]
+      }
+    ],
+    "labels": {
+      "client": "CLIENT",
+      "promoter": "DEVELOPER",
+      "location": "LOCATION",
+      "scope": "SCOPE",
+      "services": "SERVICES"
+    },
+    "items": {
+      "albigasta-aqueduct": {
+        "name": "Albigasta Aqueduct Network and Water Treatment Plants",
+        "location": "Quirós, Catamarca, and Frías, Santiago del Estero",
+        "scope": "50 km of Ø 700/1000 mm aqueduct and 800 m³/h treatment plants",
+        "services": "Civil, hydraulic, electrical and architectural detailed design"
+      },
+      "brigadier-quiroga-avenue": {
+        "name": "Road restoration of Av. Brigadier Quiroga",
+        "location": "Recoleta, Buenos Aires",
+        "scope": "4 km urban road crossing",
+        "services": "Road, hydraulic, electrical, urban architecture and landscape detailed design"
+      },
+      "dock-f-repaving": {
+        "name": "Repaving of the Northwest Pier, Dock F",
+        "location": "CABA",
+        "scope": "Port road project",
+        "services": "Road and hydraulic detailed design"
+      },
+      "esquel-substation": {
+        "name": "Esquel Transformer Substation",
+        "location": "Esquel, Chubut",
+        "scope": "132/33 kV substation",
+        "services": "Civil works and architectural detailed design"
+      },
+      "tc2000-street-circuit": {
+        "name": "TC2000 Street Circuit",
+        "location": "Villa Riachuelo, CABA",
+        "scope": "2,500 m circuit to FIA and ACA standards",
+        "services": "Topographic survey, design and works project, setting out"
+      },
+      "rp67-vaca-muerta": {
+        "name": "RP No. 67, Neuquén – Vaca Muerta",
+        "location": "Centenario, Neuquén",
+        "scope": "Roundabout road design",
+        "services": "Road detailed design"
+      },
+      "banco-ciudad-club": {
+        "name": "Club Banco Ciudad",
+        "location": "Vicente López, Buenos Aires",
+        "scope": "Design of leisure buildings for the club",
+        "services": "Survey, detailed design and setting out"
+      },
+      "epet-24": {
+        "name": "E.P.E.T. No. 24",
+        "location": "Rincón de los Sauces, Neuquén",
+        "scope": "4,942 m² built area",
+        "services": "Detailed design and BIM modeling"
+      },
+      "rada-tilly-treatment-plant": {
+        "name": "Rada Tilly Wastewater Treatment Plant",
+        "location": "Rada Tilly, Chubut Province",
+        "scope": "Capacity for 20,000 inhabitants",
+        "services": "Civil works detailed design"
+      },
+      "puerto-galvan": {
+        "name": "Puerto Galván",
+        "location": "Port of Bahía Blanca",
+        "scope": "Revamping of Berth 5",
+        "services": "Structural verification of the mooring pier"
+      },
+      "river-monumental": {
+        "name": "River Monumental",
+        "location": "Estadio Monumental, CABA",
+        "scope": "Stormwater drainage",
+        "services": "Survey and hydraulic design"
+      },
+      "river-camp": {
+        "name": "River Camp",
+        "location": "River Camp, Ezeiza, Buenos Aires Province",
+        "scope": "Stormwater drainage",
+        "services": "Survey and hydraulic design"
+      }
+    }
+  },
+  "contact": {
+    "heading": "Let's talk about\nyour next project",
+    "phoneLabel": "PHONE / WHATSAPP",
+    "addressLabel": "ADDRESS",
+    "emailLabel": "EMAIL",
+    "brochure": "Download our brochure (ENG)",
+    "otherLanguages": "Other languages:",
+    "rights": "All rights reserved.",
+    "whatsappAria": "Contact us on WhatsApp"
+  },
+  "form": {
+    "title": "Send us your inquiry",
+    "subtitle": "We'll get back to you shortly.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "company": "Company",
+    "service": "Service of interest",
+    "otherService": "Other",
+    "message": "Message",
+    "submit": "Send inquiry",
+    "sending": "Sending…",
+    "status": {
+      "success": "Thank you! We received your inquiry and will get back to you shortly.",
+      "invalid": "Please check your details: name, a valid email and a message of at least 10 characters.",
+      "captcha": "We couldn't verify that you're not a robot. Please try again.",
+      "error": "We couldn't send your inquiry. Please try again or message us on WhatsApp."
+    }
+  }
+}

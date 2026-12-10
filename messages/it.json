@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "title": "5D Ingeniería",
+    "description": "Ingegneria, architettura e tecnologia al servizio dello sviluppo integrale dei progetti."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Servizi",
+    "projects": "Progetti",
+    "clients": "Clienti",
+    "contact": "Contatti",
+    "quote": "Richiedi un preventivo",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "logoAlt": "Cinco D Ingeniería"
+  },
+  "servicePage": {
+    "previous": "← PRECEDENTE",
+    "next": "SUCCESSIVO →"
+  },
+  "services": {
+    "bim": {
+      "title": "Metodologia BIM e Gestione Digitale dei Progetti",
+      "short": "Metodologia BIM",
+      "items": [
+        { "title": "Modellazione e coordinamento BIM", "text": "Applicati a progetti di opere civili, architettura e urbanistica, integrando le informazioni tecniche e le diverse discipline per ottimizzarne lo sviluppo e l'esecuzione." },
+        { "title": "Digital Twins (Gemelli Digitali)", "text": "Integriamo modelli BIM e informazioni tecniche per rappresentare e monitorare le infrastrutture, dalla progettazione all'utilizzo e alla manutenzione." },
+        { "title": "Computo e preventivo", "text": "Quantificazione di materiali, superfici, componenti ed elementi costruttivi collegati al modello BIM." },
+        { "title": "Progettazione impianti MEP", "text": "Sviluppo dei tracciati, coordinamento dei sistemi, dimensionamento degli elementi e risoluzione funzionale degli impianti." },
+        { "title": "Rilevamento e risoluzione delle interferenze", "text": "Coordinamento interdisciplinare dei modelli BIM per individuare e risolvere i conflitti prima della fase costruttiva." },
+        { "title": "Documentazione e tavole tecniche", "text": "Elaborazione di piante, sezioni, prospetti, dettagli costruttivi e specifiche tecniche." },
+        { "title": "VR – Realtà Virtuale", "text": "Visualizzazione dei modelli BIM che ci permette di esplorare gli spazi e valutare le soluzioni prima della loro realizzazione." }
+      ]
+    },
+    "structural-design": {
+      "title": "Progettazione e Calcolo Strutturale",
+      "short": "Calcolo Strutturale",
+      "items": [
+        { "title": "Progettazione e analisi strutturale", "text": "Sviluppo e progettazione di sistemi strutturali. Analisi delle sollecitazioni, della stabilità e del comportamento strutturale per garantire sicurezza ed efficienza costruttiva." },
+        { "title": "Calcolo e dimensionamento", "text": "Dimensionamento e verifica degli elementi strutturali secondo criteri normativi e analisi dei carichi." },
+        { "title": "Progettazione delle armature", "text": "Calcolo e disposizione delle armature per elementi in calcestruzzo armato. Definizione di diametri, interassi e dettagli costruttivi." },
+        { "title": "Documentazione e tavole delle armature", "text": "Elaborazione della documentazione tecnica per la realizzazione delle strutture." },
+        { "title": "Progettazione delle fondazioni", "text": "Analisi e progettazione dei sistemi di fondazione in base alle caratteristiche del terreno e alle sollecitazioni strutturali." }
+      ]
+    },
+    "architecture": {
+      "title": "Architettura, Interior Design e Urbanistica",
+      "short": "Architettura e Urbanistica",
+      "items": [
+        { "title": "Progetto e documentazione architettonica", "text": "Progettazione ed elaborazione della documentazione necessaria per la realizzazione: piante, sezioni, prospetti, dettagli costruttivi e specifiche tecniche." },
+        { "title": "Design di arredi per interni ed esterni", "text": "Definizione di dimensioni, posizionamento e materiali adeguati al progetto." },
+        { "title": "Progettazione dei serramenti", "text": "Definizione di tipologie, sistemi di apertura, materiali e abachi." },
+        { "title": "Scelta di materiali, rivestimenti e finiture", "text": "Consulenza e selezione di soluzioni tecniche, estetiche e funzionali per interni ed esterni." },
+        { "title": "Scelta di sanitari, rubinetterie e attrezzature", "text": "Valutazione di caratteristiche tecniche, prestazioni e funzionalità per i diversi spazi del progetto." },
+        { "title": "Progettazione integrale degli impianti", "text": "Coordinamento funzionale e tecnico degli impianti del progetto." },
+        { "title": "Progettazione illuminotecnica", "text": "Scelta degli apparecchi di illuminazione secondo criteri funzionali, tecnici ed estetici." },
+        { "title": "Progettazione degli spazi esterni", "text": "Progettazione e pianificazione di aree verdi e spazi di transizione." },
+        { "title": "Progettazione urbana e dello spazio pubblico", "text": "Sviluppo di proposte urbane, percorsi, aree di sosta, arredo urbano, accessibilità e integrazione territoriale." }
+      ]
+    },
+    "materials-lab": {
+      "title": "Laboratorio e Tecnologia dei Materiali",
+      "short": "Laboratorio",
+      "items": [
+        { "title": "Tecnologia del calcestruzzo", "text": "Progettazione delle miscele, prove sui provini, controllo statistico delle resistenze e prelievi in cantiere." },
+        { "title": "Meccanica dei terreni", "text": "Studi geotecnici, prove SPT, campionamento in situ, classificazione dei terreni e falda freatica." },
+        { "title": "Laboratorio bitumi", "text": "Progettazione e controllo di miscele e aggregati, estrazione di carote e prove." }
+      ]
+    },
+    "surveying": {
+      "title": "Topografia",
+      "short": "Topografia",
+      "items": [
+        { "title": "Topografia di cantiere", "text": "Tracciamento degli elementi, verifica di quote e livelli per garantire la corretta realizzazione del progetto." },
+        { "title": "Rilevamento delle interferenze in campo con georadar", "text": "Rilievo e individuazione di elementi tramite tecnologia georadar per pianificare interventi sicuri e precisi." },
+        { "title": "Rilievi e livellazioni", "text": "Acquisizione di dati planoaltimetrici del terreno. Determinazione di coordinate, quote e dislivelli per lo sviluppo dei progetti." },
+        { "title": "Tavole topografiche", "text": "Documentazione grafica del terreno con le sue caratteristiche planimetriche e altimetriche, confini, livelli ed elementi esistenti." },
+        { "title": "Rilievo fotogrammetrico, ortomosaici e modelli digitali di elevazione", "text": "Acquisizione ed elaborazione di immagini aeree per generare ortomosaici georeferenziati e modelli digitali del terreno." },
+        { "title": "Calcolo dei volumi", "text": "Determinazione dei volumi di terreno, scavi, riempimenti e movimenti di terra mediante modelli digitali." },
+        { "title": "Misurazione dell'avanzamento dei lavori", "text": "Monitoraggio e quantificazione dell'avanzamento fisico dei lavori." }
+      ]
+    },
+    "geotechnics": {
+      "title": "Geotecnica e Geologia",
+      "short": "Geotecnica e Geologia",
+      "items": [
+        { "title": "Studi geotecnici", "text": "Studi geotecnici per opere civili e stradali." },
+        { "title": "Prove penetrometriche standard SPT", "text": "Caratterizzazione della resistenza e della stratigrafia del terreno." },
+        { "title": "Prova penetrometrica dinamica a cono (DCP)", "text": "Valutazione in situ della capacità portante e dell'uniformità del terreno." },
+        { "title": "Profilo stratigrafico del terreno", "text": "Rappresentazione e interpretazione dei diversi strati del terreno." },
+        { "title": "Carte geomorfologiche e geologiche", "text": "Analisi e interpretazione delle caratteristiche geologiche e geomorfologiche del territorio." },
+        { "title": "Carte dell'uso del suolo", "text": "Analisi e rappresentazione cartografica degli usi e dell'occupazione del territorio." },
+        { "title": "Evoluzione fluviale e dinamica dei corsi d'acqua", "text": "Analisi idrologica, geomorfologica e territoriale." },
+        { "title": "Interpretazione di relazioni tecniche", "text": "Interpretazione e analisi di relazioni in geologia, attività mineraria e petrolifera." },
+        { "title": "Studi idrogeologici", "text": "Valutazione delle caratteristiche e del comportamento delle acque sotterranee." }
+      ]
+    },
+    "environment": {
+      "title": "Ambiente",
+      "short": "Ambiente",
+      "items": [
+        { "title": "Valutazione di impatto ambientale (VIA)", "text": "Individuazione e valutazione degli impatti associati a progetti e opere." },
+        { "title": "Piani di Gestione Ambientale e Sociale (PGAS)", "text": "Definizione di misure, programmi e procedure di gestione." },
+        { "title": "Calcolo dell'impronta di carbonio", "text": "Misurazione e analisi delle emissioni di gas serra." },
+        { "title": "Monitoraggio ambientale del cantiere", "text": "Monitoraggio tecnico delle prestazioni ambientali durante l'esecuzione." },
+        { "title": "Programmi di formazione ambientale", "text": "Formazione e sensibilizzazione dei gruppi di lavoro." },
+        { "title": "Sistemi informativi geografici", "text": "Mappature, fotointerpretazione e utilizzo di strumenti GIS." },
+        { "title": "Analisi degli incendi", "text": "Valutazione dell'occorrenza e della gravità degli incendi." },
+        { "title": "Efficienza energetica", "text": "Pianificazione di misure per ottimizzare il consumo di energia." },
+        { "title": "Gestione dei rifiuti", "text": "Raccolta differenziata dei rifiuti con inclusione sociale." },
+        { "title": "Analisi multicriterio", "text": "Valutazione integrata di variabili ambientali, sociali e territoriali." }
+      ]
+    },
+    "socioeconomic-studies": {
+      "title": "Studi Socioeconomici",
+      "short": "Studi Socioeconomici",
+      "items": [
+        { "title": "Processi di partecipazione sociale e reinsediamento", "text": "Progettazione e accompagnamento dei processi di partecipazione sociale." },
+        { "title": "Laboratori partecipativi e focus group", "text": "Momenti di ascolto, confronto e costruzione collettiva." },
+        { "title": "Prospettiva di genere e diversità", "text": "Integrazione trasversale degli approcci di genere, diversità e inclusione." },
+        { "title": "Analisi socioculturali", "text": "Lettura territoriale e valutazione dei contesti sociali." },
+        { "title": "Monitoraggio e valutazioni ex post", "text": "Monitoraggio e valutazione dei risultati e degli impatti dei progetti." },
+        { "title": "Indicatori di impatto e di risultato", "text": "Formulazione di indicatori per la misurazione delle prestazioni." },
+        { "title": "Rafforzamento istituzionale", "text": "Sviluppo di capacità, strumenti e processi di gestione." }
+      ]
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Ingegneria, architettura e tecnologia al servizio dello sviluppo integrale dei progetti.",
+      "servicesCta": "I nostri servizi",
+      "projectsCta": "Vedi progetti",
+      "stats": [
+        "progetti e lavori realizzati",
+        "aziende ed enti si sono affidati a noi",
+        "province con opere proprie",
+        "aree di specializzazione"
+      ]
+    },
+    "about": {
+      "title": "Chi siamo",
+      "paragraphs": [
+        "Siamo un team multidisciplinare di professionisti che integra **ingegneria, architettura e innovazione tecnologica**, adottando nuove metodologie di lavoro e strumenti avanzati per offrire soluzioni efficienti e di qualità.",
+        "Ci concentriamo sullo sviluppo dei progetti applicando conoscenza tecnica, esperienza professionale e **processi di lavoro standardizzati**, adattati alle esigenze di ciascun progetto.",
+        "Offriamo un servizio integrale che combina ottimizzazione delle risorse, **metodologia BIM**, studi specialistici e tecnologie digitali, promuovendo il miglioramento continuo e la tutela dell'ambiente.",
+        "Forniamo **soluzioni integrali** ad aziende, province, comuni ed enti pubblici."
+      ],
+      "photoAlt": "Uffici, tecnologia e lavoro in cantiere di Cinco D Ingeniería"
+    },
+    "technology": {
+      "title": "Implementiamo il BIM e le tecnologie digitali",
+      "paragraphs": [
+        "Applichiamo la metodologia **BIM (Building Information Modeling)** allo sviluppo di progetti di ingegneria, architettura e infrastrutture.",
+        "Integriamo tecnologia, conoscenza tecnica e diverse discipline per affrontare ogni progetto in modo coordinato, dalle prime fasi di progettazione fino alla realizzazione.",
+        "Attraverso la modellazione digitale e i gemelli digitali ottimizziamo i processi, miglioriamo il coordinamento e anticipiamo possibili interferenze.",
+        "Integriamo modelli BIM e rilievi con GPS, drone e georadar nel **sistema di guida 3D delle macchine**."
+      ]
+    },
+    "specialties": {
+      "title": "Siamo specializzati in",
+      "areas": [
+        {
+          "title": "STUDI E CONSULENZA",
+          "items": ["Consulenza tecnica", "Studi di costi e preventivi", "Fattibilità economica", "Studi di impatto ambientale", "Redazione di capitolati", "Studi dei terreni"]
+        },
+        { "title": "PROGETTI E DOCUMENTAZIONE", "items": ["Progetti esecutivi", "Revisione di progetti"] },
+        { "title": "DIREZIONE E GESTIONE DEI LAVORI", "items": ["Direzione lavori", "Ispezione dei lavori"] },
+        {
+          "title": "TECNOLOGIA E INNOVAZIONE",
+          "items": ["Implementazione BIM", "Modellazione 3D", "Gemelli digitali", "Tecnologie applicate alle costruzioni"]
+        }
+      ]
+    },
+    "featured": { "title": "Progetti in evidenza", "viewAll": "Vedi tutti i progetti" },
+    "clients": { "title": "I nostri clienti" }
+  },
+  "projects": {
+    "title": "I nostri progetti",
+    "doneTab": "PROGETTI REALIZZATI",
+    "otherTab": "ALTRI LAVORI",
+    "worksCount": "{count} LAVORI",
+    "otherWorks": [
+      {
+        "title": "RILIEVI",
+        "items": [
+          "Rilievo topografico Opera Rete Fognaria, località Carlos Spegazzini, Partido di Ezeiza, Provincia di Buenos Aires – AySA.",
+          "Rilievo Impianto di Trattamento delle Acque Reflue, Città di Chascomús – DIPAC.",
+          "Rilievo Parque Bicentenario e Plaza Eucaliptus, San Martín, Provincia di Buenos Aires – ComiRec (Comitato di Bacino del Fiume Reconquista).",
+          "Rilievo Strada Provinciale N° 20, lunghezza 20 km, tratto La Viruta – Scuola 19 – Stazione ferroviaria Don Cipriano, Provincia di Buenos Aires – Direzione della Viabilità della Provincia di Buenos Aires.",
+          "Rilievo Strada Provinciale N° 20, lunghezza 15 km, tratto RP N° 36 – La Viruta, Provincia di Buenos Aires – Direzione della Viabilità della Provincia di Buenos Aires.",
+          "Rilievo Strada Provinciale N° 16, tratto RP N° 6 – Scuola 7, e Strada 100-03, tratto RP N° 6 – Strada 100-02, lunghezza 16 km, Provincia di Buenos Aires – Direzione della Viabilità della Provincia di Buenos Aires.",
+          "Rilievo Strada Provinciale N° 31, Provincia di Buenos Aires, lunghezza 22 km, tratto San Antonio de Areco – confine Carmen de Areco – Direzione della Viabilità della Provincia di Buenos Aires.",
+          "Rilievo Strada Rurale 129-02, lunghezza 4 km, tratto RP N° 16 – confine Esteban Echeverría – Direzione della Viabilità della Provincia di Buenos Aires.",
+          "Rilievo Strada Rurale 013-01, lunghezza 20 km, tratto RP N° 215 – RP N° 2 – Direzione della Viabilità della Provincia di Buenos Aires.",
+          "Rilievo Laguna de Ranchos, lunghezza 4 km – Direzione della Viabilità della Provincia di Buenos Aires.",
+          "Rilievo Treno Universitario, Città di La Plata, Provincia di Buenos Aires – ADIF.",
+          "Rilievo di un quartiere residenziale, località di Guernica, Provincia di Buenos Aires.",
+          "Rilievo Cava 3 Espigas, località di Luján, Provincia di Buenos Aires."
+        ]
+      },
+      {
+        "title": "ISPEZIONI",
+        "items": [
+          "Ispezione Calle Colombia, Comune di Chascomús, Provincia di Buenos Aires.",
+          "Ispezione Rete Fognaria Principale, Città di Chascomús, Provincia di Buenos Aires – Comune di Chascomús."
+        ]
+      },
+      {
+        "title": "LABORATORIO",
+        "items": [
+          "Servizio di laboratorio, Progetto Costanera Vicente López, Provincia di Buenos Aires.",
+          "Prove non distruttive sul calcestruzzo, edificio residenziale plurifamiliare – Playa Construcciones S.A.",
+          "Studi dei terreni, lottizzazioni della Città di La Plata.",
+          "Servizio di tecnologia del calcestruzzo per impianti di calcestruzzo.",
+          "Controllo qualità, Strada Nazionale N° 3 – sopraelevata RP N° 21 – innesto RP N° 6."
+        ]
+      },
+      {
+        "title": "SOCIALE E AMBIENTALE",
+        "items": [
+          "Misurazione e bilancio dell'Impronta di Carbonio, campi petroliferi, Añelo, Provincia di Neuquén.",
+          "Genere, etica e integrità, Opera Acquedotto del Río Colorado e opere complementari a nord di Santa Rosa, La Pampa.",
+          "Integrazione della prospettiva di genere in cantiere e trasparenza e integrità nelle opere pubbliche, Opera di Adeguamento del Tratto Medio del Fiume Luján."
+        ]
+      },
+      {
+        "title": "PROGETTI",
+        "items": [
+          "Progetto Strada Provinciale N° 20, tratto La Viruta – Strada Provinciale N° 36.",
+          "Progetto Aeroclub Città di Chascomús, Provincia di Buenos Aires.",
+          "Progetto Integrale Acque Meteoriche Estadio Monumental.",
+          "Collaborazione Acquedotto Interprovinciale Santa Fe – Córdoba.",
+          "Collaborazione Impianto di Trattamento Acquedotto Coronda.",
+          "Progetto Integrale Acque Meteoriche River Camp."
+        ]
+      }
+    ],
+    "labels": {
+      "client": "CLIENTE",
+      "promoter": "PROMOTORE",
+      "location": "UBICAZIONE",
+      "scope": "PORTATA",
+      "services": "SERVIZI"
+    },
+    "items": {
+      "albigasta-aqueduct": {
+        "name": "Rete di Acquedotti Albigasta e Impianti di Potabilizzazione",
+        "location": "Quirós, Catamarca, e Frías, Santiago del Estero",
+        "scope": "50 km di acquedotto Ø 700/1000 mm e impianti di trattamento da 800 m³/h",
+        "services": "Progetto esecutivo civile, idraulico, elettrico e architettonico"
+      },
+      "brigadier-quiroga-avenue": {
+        "name": "Ripristino della viabilità di Av. Brigadier Quiroga",
+        "location": "Recoleta, Buenos Aires",
+        "scope": "Attraversamento stradale urbano di 4 km",
+        "services": "Progetto esecutivo stradale, idraulico, elettrico, di architettura urbana e paesaggistico"
+      },
+      "dock-f-repaving": {
+        "name": "Ripavimentazione Molo Nord-Ovest Darsena F",
+        "location": "CABA",
+        "scope": "Progetto stradale portuale",
+        "services": "Progetto esecutivo stradale e idraulico"
+      },
+      "esquel-substation": {
+        "name": "Sottostazione Elettrica Esquel",
+        "location": "Esquel, Chubut",
+        "scope": "SSE 132/33 kV",
+        "services": "Progetto esecutivo di opere civili e architettura"
+      },
+      "tc2000-street-circuit": {
+        "name": "Circuito Cittadino TC2000",
+        "location": "Villa Riachuelo, CABA",
+        "scope": "Circuito di 2.500 m secondo le norme FIA e ACA",
+        "services": "Rilievo planoaltimetrico, progettazione e progetto dell'opera, tracciamenti"
+      },
+      "rp67-vaca-muerta": {
+        "name": "RP N°67, Neuquén – Vaca Muerta",
+        "location": "Centenario, Neuquén",
+        "scope": "Progettazione stradale di rotatorie",
+        "services": "Progetto esecutivo stradale"
+      },
+      "banco-ciudad-club": {
+        "name": "Club Banco Ciudad",
+        "location": "Vicente López, Buenos Aires",
+        "scope": "Progettazione di edifici destinati al tempo libero per il club",
+        "services": "Rilievo, progetto esecutivo e tracciamento"
+      },
+      "epet-24": {
+        "name": "E.P.E.T. N° 24",
+        "location": "Rincón de los Sauces, Neuquén",
+        "scope": "Superficie costruita di 4.942 m²",
+        "services": "Progetto esecutivo e modellazione BIM"
+      },
+      "rada-tilly-treatment-plant": {
+        "name": "Impianto di Trattamento delle Acque Reflue Rada Tilly",
+        "location": "Rada Tilly, Provincia di Chubut",
+        "scope": "Capacità per 20.000 abitanti",
+        "services": "Progetto esecutivo di opere civili"
+      },
+      "puerto-galvan": {
+        "name": "Puerto Galván",
+        "location": "Porto di Bahía Blanca",
+        "scope": "Revamping dell'Ormeggio 5",
+        "services": "Verifica strutturale del molo di ormeggio"
+      },
+      "river-monumental": {
+        "name": "River Monumental",
+        "location": "Estadio Monumental, CABA",
+        "scope": "Drenaggio delle acque meteoriche",
+        "services": "Rilievo e progetto idraulico"
+      },
+      "river-camp": {
+        "name": "River Camp",
+        "location": "River Camp, Ezeiza, Provincia di Buenos Aires",
+        "scope": "Drenaggio delle acque meteoriche",
+        "services": "Rilievo e progetto idraulico"
+      }
+    }
+  },
+  "contact": {
+    "heading": "Parliamo del\ntuo prossimo progetto",
+    "phoneLabel": "TELEFONO / WHATSAPP",
+    "addressLabel": "INDIRIZZO",
+    "emailLabel": "EMAIL",
+    "brochure": "Scarica la nostra brochure (IT)",
+    "otherLanguages": "Altre lingue:",
+    "rights": "Tutti i diritti riservati.",
+    "whatsappAria": "Contattaci su WhatsApp"
+  },
+  "form": {
+    "title": "Inviaci la tua richiesta",
+    "subtitle": "Ti risponderemo al più presto.",
+    "name": "Nome",
+    "email": "Email",
+    "phone": "Telefono",
+    "company": "Azienda",
+    "service": "Servizio di interesse",
+    "otherService": "Altro",
+    "message": "Messaggio",
+    "submit": "Invia richiesta",
+    "sending": "Invio in corso…",
+    "status": {
+      "success": "Grazie! Abbiamo ricevuto la tua richiesta e ti risponderemo al più presto.",
+      "invalid": "Controlla i dati: nome, email valida e un messaggio di almeno 10 caratteri.",
+      "captcha": "Non siamo riusciti a verificare che tu non sia un robot. Riprova.",
+      "error": "Non siamo riusciti a inviare la tua richiesta. Riprova o scrivici su WhatsApp."
+    }
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "title": "5D Ingeniería",
+    "description": "以工程、建筑与技术服务于项目的全面开发。"
+  },
+  "nav": {
+    "home": "首页",
+    "services": "服务",
+    "projects": "项目",
+    "clients": "客户",
+    "contact": "联系我们",
+    "quote": "获取报价",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "logoAlt": "Cinco D Ingeniería"
+  },
+  "servicePage": {
+    "previous": "← 上一个",
+    "next": "下一个 →"
+  },
+  "services": {
+    "bim": {
+      "title": "BIM 方法与项目数字化管理",
+      "short": "BIM 方法",
+      "items": [
+        { "title": "BIM 建模与协调", "text": "应用于土木工程、建筑和城市规划项目，整合技术信息与各专业，优化项目的开发与实施。" },
+        { "title": "数字孪生", "text": "我们整合 BIM 模型与技术信息，对基础设施从设计到使用与维护的全过程进行呈现和监测。" },
+        { "title": "工程量计算与预算", "text": "对与 BIM 模型关联的材料、面积、构件及建筑元素进行量化。" },
+        { "title": "MEP 机电设计", "text": "管线布置、系统协调、构件选型及机电系统的功能性解决方案。" },
+        { "title": "碰撞检测与解决", "text": "对 BIM 模型进行跨专业协调，在施工阶段前发现并解决冲突。" },
+        { "title": "技术文件与图纸", "text": "编制平面图、剖面图、立面图、构造详图及技术规范。" },
+        { "title": "VR 虚拟现实", "text": "通过 BIM 模型可视化，在实施前探索空间并评估方案。" }
+      ]
+    },
+    "structural-design": {
+      "title": "结构设计与计算",
+      "short": "结构计算",
+      "items": [
+        { "title": "结构设计与分析", "text": "结构体系的开发与设计。分析荷载、稳定性及结构性能，确保安全与施工效率。" },
+        { "title": "计算与截面设计", "text": "依据规范标准和荷载分析，对结构构件进行截面设计与验算。" },
+        { "title": "配筋设计", "text": "钢筋混凝土构件的配筋计算与布置。确定钢筋直径、间距及构造详图。" },
+        { "title": "文件与配筋图", "text": "编制结构施工所需的技术文件。" },
+        { "title": "基础设计", "text": "根据土壤特性和结构荷载分析并设计基础体系。" }
+      ]
+    },
+    "architecture": {
+      "title": "建筑、室内设计与城市规划",
+      "short": "建筑与城市规划",
+      "items": [
+        { "title": "建筑设计与文件", "text": "项目设计及施工所需文件的编制：平面图、剖面图、立面图、构造详图及技术规范。" },
+        { "title": "室内外家具设计", "text": "确定适合项目的尺寸、位置和材料。" },
+        { "title": "门窗设计", "text": "确定门窗类型、开启方式、材料并编制门窗表。" },
+        { "title": "材料、饰面与收口选型", "text": "为室内外提供技术、美观与功能兼顾的方案咨询与选型。" },
+        { "title": "洁具、龙头与设备选型", "text": "针对项目各空间评估技术特性、性能与功能。" },
+        { "title": "综合机电设计", "text": "项目机电系统的功能与技术协调。" },
+        { "title": "照明设计", "text": "依据功能、技术与美学标准选择灯具。" },
+        { "title": "室外空间设计", "text": "绿地及过渡空间的设计与规划。" },
+        { "title": "城市与公共空间设计", "text": "制定城市方案，包括流线、休憩区、公共设施、无障碍设计及区域融合。" }
+      ]
+    },
+    "materials-lab": {
+      "title": "实验室与材料技术",
+      "short": "实验室",
+      "items": [
+        { "title": "混凝土技术", "text": "配合比设计、试件检测、强度统计控制及现场取样。" },
+        { "title": "土力学", "text": "岩土勘察、SPT 试验、现场取样、土壤分类及地下水位测定。" },
+        { "title": "沥青实验室", "text": "混合料与集料的设计与控制、芯样钻取及试验。" }
+      ]
+    },
+    "surveying": {
+      "title": "测量",
+      "short": "测量",
+      "items": [
+        { "title": "施工测量", "text": "构件放样，标高与水准核查，确保项目准确实施。" },
+        { "title": "探地雷达现场管线探测", "text": "利用探地雷达技术勘测并探测地下设施，规划安全、精确的施工。" },
+        { "title": "测绘与水准测量", "text": "获取地形平面与高程数据。确定坐标、标高和高差，用于项目开发。" },
+        { "title": "地形图", "text": "地形的图形化文件，包含平面与高程特征、边界、标高及现有设施。" },
+        { "title": "摄影测量、正射影像与数字高程模型", "text": "采集并处理航空影像，生成地理配准的正射影像和数字地形模型。" },
+        { "title": "土方量计算", "text": "利用数字模型计算土方、开挖、回填及土方工程量。" },
+        { "title": "工程进度测量", "text": "跟踪并量化工程实体进度。" }
+      ]
+    },
+    "geotechnics": {
+      "title": "岩土工程与地质",
+      "short": "岩土工程与地质",
+      "items": [
+        { "title": "岩土勘察", "text": "为土木和道路工程开展岩土勘察。" },
+        { "title": "标准贯入试验（SPT）", "text": "表征土壤强度与地层结构。" },
+        { "title": "动力触探试验（DCP）", "text": "现场评估地基承载力与均匀性。" },
+        { "title": "土层剖面", "text": "呈现并解释不同地层。" },
+        { "title": "地貌图与地质图", "text": "分析和解释区域的地质与地貌特征。" },
+        { "title": "土地利用图", "text": "对土地利用和占用情况进行分析与制图。" },
+        { "title": "河流演变与水系动态", "text": "水文、地貌及区域分析。" },
+        { "title": "技术报告解读", "text": "解读和分析地质、采矿及石油领域的报告。" },
+        { "title": "水文地质研究", "text": "评估地下水的特征与行为。" }
+      ]
+    },
+    "environment": {
+      "title": "环境",
+      "short": "环境",
+      "items": [
+        { "title": "环境影响评价（EIA）", "text": "识别和评估与项目及工程相关的影响。" },
+        { "title": "环境与社会管理计划（ESMP）", "text": "制定管理措施、方案与程序。" },
+        { "title": "碳足迹计算", "text": "测量和分析温室气体排放。" },
+        { "title": "施工环境监测", "text": "在施工期间对环境表现进行技术监测。" },
+        { "title": "环境培训项目", "text": "对工作团队进行培训与意识提升。" },
+        { "title": "地理信息系统", "text": "制图、影像判读及 GIS 工具应用。" },
+        { "title": "火灾分析", "text": "评估火灾的发生与严重程度。" },
+        { "title": "能源效率", "text": "规划优化能源消耗的措施。" },
+        { "title": "废弃物管理", "text": "结合社会包容的垃圾分类管理。" },
+        { "title": "多准则分析", "text": "对环境、社会和区域变量进行综合评估。" }
+      ]
+    },
+    "socioeconomic-studies": {
+      "title": "社会经济研究",
+      "short": "社会经济研究",
+      "items": [
+        { "title": "社会参与与移民安置", "text": "设计并陪伴社会参与过程。" },
+        { "title": "参与式工作坊与焦点小组", "text": "倾听、交流与共同建设的平台。" },
+        { "title": "性别与多元视角", "text": "将性别、多元与包容理念纳入各项工作。" },
+        { "title": "社会文化分析", "text": "区域解读及社会环境评估。" },
+        { "title": "监测与事后评估", "text": "跟踪并评估项目的成果与影响。" },
+        { "title": "影响与成果指标", "text": "制定衡量绩效的指标。" },
+        { "title": "机构能力建设", "text": "发展能力、工具与管理流程。" }
+      ]
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "以工程、建筑与技术服务于项目的全面开发。",
+      "servicesCta": "我们的服务",
+      "projectsCta": "查看项目",
+      "stats": [
+        "已完成的项目与工作",
+        "家企业和机构信任我们",
+        "个省份有我们的工程",
+        "个专业领域"
+      ]
+    },
+    "about": {
+      "title": "关于我们",
+      "paragraphs": [
+        "我们是一支多学科专业团队，融合**工程、建筑与技术创新**，采用新的工作方法和先进工具，提供高效、优质的解决方案。",
+        "我们专注于项目开发，运用专业知识、从业经验和**标准化工作流程**，并根据每个项目的需求进行调整。",
+        "我们提供综合服务，结合资源优化、**BIM 方法**、专项研究和数字技术，推动持续改进与环境保护。",
+        "我们为企业、省份、市政及公共机构提供**综合解决方案**。"
+      ],
+      "photoAlt": "Cinco D Ingeniería 的办公室、技术与现场工作"
+    },
+    "technology": {
+      "title": "我们实施 BIM 与数字技术",
+      "paragraphs": [
+        "我们将 **BIM（建筑信息模型）** 方法应用于工程、建筑和基础设施项目的开发。",
+        "我们整合技术、专业知识和各学科，从初期设计到施工实施，协调推进每个项目。",
+        "通过数字建模和数字孪生，我们优化流程、改善协调并预判潜在碰撞。",
+        "我们将 BIM 模型以及 GPS、无人机和探地雷达测量数据整合到**工程机械 3D 引导系统**中。"
+      ]
+    },
+    "specialties": {
+      "title": "我们的专长",
+      "areas": [
+        {
+          "title": "研究与咨询",
+          "items": ["技术咨询", "成本与预算研究", "经济可行性", "环境影响研究", "招标文件编制", "土壤勘察"]
+        },
+        { "title": "项目与文件", "items": ["施工图设计", "项目审查"] },
+        { "title": "工程管理", "items": ["工程监理", "工程检查"] },
+        {
+          "title": "技术与创新",
+          "items": ["BIM 实施", "3D 建模", "数字孪生", "建筑应用技术"]
+        }
+      ]
+    },
+    "featured": { "title": "精选项目", "viewAll": "查看全部项目" },
+    "clients": { "title": "我们的客户" }
+  },
+  "projects": {
+    "title": "我们的项目",
+    "doneTab": "已完成项目",
+    "otherTab": "其他工作",
+    "worksCount": "{count} 项工作",
+    "otherWorks": [
+      {
+        "title": "测量",
+        "items": [
+          "布宜诺斯艾利斯省埃塞萨区 Carlos Spegazzini 镇污水管网工程地形测量 – AySA。",
+          "Chascomús 市污水处理厂测量 – DIPAC。",
+          "布宜诺斯艾利斯省圣马丁 Parque Bicentenario 与 Plaza Eucaliptus 测量 – ComiRec（Reconquista 河流域委员会）。",
+          "布宜诺斯艾利斯省 20 号省道测量，全长 20 km，La Viruta – 第 19 学校 – Don Cipriano 火车站段 – 布宜诺斯艾利斯省公路局。",
+          "布宜诺斯艾利斯省 20 号省道测量，全长 15 km，36 号省道 – La Viruta 段 – 布宜诺斯艾利斯省公路局。",
+          "布宜诺斯艾利斯省 16 号省道（6 号省道 – 第 7 学校段）及 100-03 号道路（6 号省道 – 100-02 号道路段）测量，全长 16 km – 布宜诺斯艾利斯省公路局。",
+          "布宜诺斯艾利斯省 31 号省道测量，全长 22 km，San Antonio de Areco – Carmen de Areco 边界段 – 布宜诺斯艾利斯省公路局。",
+          "129-02 号乡村道路测量，全长 4 km，16 号省道 – Esteban Echeverría 边界段 – 布宜诺斯艾利斯省公路局。",
+          "013-01 号乡村道路测量，全长 20 km，215 号省道 – 2 号省道段 – 布宜诺斯艾利斯省公路局。",
+          "Laguna de Ranchos 测量，全长 4 km – 布宜诺斯艾利斯省公路局。",
+          "布宜诺斯艾利斯省拉普拉塔市大学列车测量 – ADIF。",
+          "布宜诺斯艾利斯省 Guernica 镇住宅区测量。",
+          "布宜诺斯艾利斯省卢汉镇 3 Espigas 采石场测量。"
+        ]
+      },
+      {
+        "title": "检查",
+        "items": [
+          "布宜诺斯艾利斯省 Chascomús 市 Colombia 街检查。",
+          "布宜诺斯艾利斯省 Chascomús 市主污水管网检查 – Chascomús 市政府。"
+        ]
+      },
+      {
+        "title": "实验室",
+        "items": [
+          "布宜诺斯艾利斯省 Costanera Vicente López 项目实验室服务。",
+          "多户住宅楼混凝土无损检测 – Playa Construcciones S.A.",
+          "拉普拉塔市住宅区土壤勘察。",
+          "为混凝土搅拌站提供混凝土技术服务。",
+          "3 号国道质量控制 – 21 号省道立交 – 6 号省道交汇处。"
+        ]
+      },
+      {
+        "title": "社会与环境",
+        "items": [
+          "内乌肯省 Añelo 石油营地碳足迹测量与核算。",
+          "性别、伦理与诚信，Río Colorado 输水管道工程及拉潘帕省圣罗莎以北配套工程。",
+          "施工中的性别主流化以及公共工程的透明与诚信，卢汉河中段整治工程。"
+        ]
+      },
+      {
+        "title": "项目",
+        "items": [
+          "20 号省道项目，La Viruta – 36 号省道段。",
+          "布宜诺斯艾利斯省 Chascomús 市航空俱乐部项目。",
+          "Estadio Monumental 综合雨水排放项目。",
+          "参与圣菲 – 科尔多瓦跨省输水管道。",
+          "参与 Coronda 输水管道处理厂。",
+          "River Camp 综合雨水排放项目。"
+        ]
+      }
+    ],
+    "labels": {
+      "client": "客户",
+      "promoter": "开发方",
+      "location": "地点",
+      "scope": "规模",
+      "services": "服务"
+    },
+    "items": {
+      "albigasta-aqueduct": {
+        "name": "Albigasta 输水管网与净水厂",
+        "location": "卡塔马卡省 Quirós 与圣地亚哥-德尔埃斯特罗省 Frías",
+        "scope": "50 km Ø 700/1000 mm 输水管道及 800 m³/h 处理厂",
+        "services": "土木、水利、电气及建筑施工图设计"
+      },
+      "brigadier-quiroga-avenue": {
+        "name": "Brigadier Quiroga 大道道路修复",
+        "location": "布宜诺斯艾利斯 Recoleta",
+        "scope": "4 km 城市道路",
+        "services": "道路、水利、电气、城市建筑及景观施工图设计"
+      },
+      "dock-f-repaving": {
+        "name": "F 港池西北码头路面翻修",
+        "location": "布宜诺斯艾利斯市",
+        "scope": "港口道路项目",
+        "services": "道路及水利施工图设计"
+      },
+      "esquel-substation": {
+        "name": "Esquel 变电站",
+        "location": "丘布特省 Esquel",
+        "scope": "132/33 kV 变电站",
+        "services": "土建及建筑施工图设计"
+      },
+      "tc2000-street-circuit": {
+        "name": "TC2000 街道赛道",
+        "location": "布宜诺斯艾利斯市 Villa Riachuelo",
+        "scope": "符合 FIA 与 ACA 标准的 2,500 m 赛道",
+        "services": "地形测量、工程设计与项目、放样"
+      },
+      "rp67-vaca-muerta": {
+        "name": "67 号省道，内乌肯 – Vaca Muerta",
+        "location": "内乌肯省 Centenario",
+        "scope": "环岛道路设计",
+        "services": "道路施工图设计"
+      },
+      "banco-ciudad-club": {
+        "name": "Banco Ciudad 俱乐部",
+        "location": "布宜诺斯艾利斯 Vicente López",
+        "scope": "俱乐部休闲建筑设计",
+        "services": "测量、施工图设计与放样"
+      },
+      "epet-24": {
+        "name": "E.P.E.T. 第 24 号学校",
+        "location": "内乌肯省 Rincón de los Sauces",
+        "scope": "建筑面积 4,942 m²",
+        "services": "施工图设计与 BIM 建模"
+      },
+      "rada-tilly-treatment-plant": {
+        "name": "Rada Tilly 污水处理厂",
+        "location": "丘布特省 Rada Tilly",
+        "scope": "服务 20,000 名居民",
+        "services": "土建施工图设计"
+      },
+      "puerto-galvan": {
+        "name": "Puerto Galván",
+        "location": "布兰卡港",
+        "scope": "5 号泊位改造",
+        "services": "系泊码头结构验算"
+      },
+      "river-monumental": {
+        "name": "River Monumental",
+        "location": "布宜诺斯艾利斯市 Estadio Monumental",
+        "scope": "雨水排放",
+        "services": "测量与水利设计"
+      },
+      "river-camp": {
+        "name": "River Camp",
+        "location": "布宜诺斯艾利斯省埃塞萨 River Camp",
+        "scope": "雨水排放",
+        "services": "测量与水利设计"
+      }
+    }
+  },
+  "contact": {
+    "heading": "聊聊您的\n下一个项目",
+    "phoneLabel": "电话 / WHATSAPP",
+    "addressLabel": "地址",
+    "emailLabel": "电子邮箱",
+    "brochure": "下载我们的宣传册（中文）",
+    "otherLanguages": "其他语言：",
+    "rights": "版权所有。",
+    "whatsappAria": "通过 WhatsApp 联系我们"
+  },
+  "form": {
+    "title": "发送您的咨询",
+    "subtitle": "我们会尽快回复您。",
+    "name": "姓名",
+    "email": "电子邮箱",
+    "phone": "电话",
+    "company": "公司",
+    "service": "感兴趣的服务",
+    "otherService": "其他",
+    "message": "留言",
+    "submit": "发送咨询",
+    "sending": "发送中…",
+    "status": {
+      "success": "谢谢！我们已收到您的咨询，会尽快回复您。",
+      "invalid": "请检查您的信息：姓名、有效的电子邮箱及至少 10 个字符的留言。",
+      "captcha": "无法验证您不是机器人，请重试。",
+      "error": "无法发送您的咨询，请重试或通过 WhatsApp 联系我们。"
+    }
+  }
+}
