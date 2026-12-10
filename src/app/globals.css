@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-aqua: #14bbab;
+  --color-aqua-text: #0a776d;
+  --color-aqua-dark: #0e9b8d;
+  --color-night: #0e2531;
+  --color-night-2: #14313f;
+  --color-ink: #1d2b33;
+  --color-muted: #44535b;
+  --color-line: #e3e8eb;
+  --color-pale: #f4f7f8;
+  --color-whatsapp: #25d366;
+
+  --font-sans: var(--font-plex), sans-serif;
+  --font-display: var(--font-schibsted), sans-serif;
+
+  /* el diseño pasa a mobile en 760px */
+  --breakpoint-md: 761px;
+
+  --animate-hero-in: hero-in 0.5s ease-out both;
+  --animate-reveal: reveal-in 0.7s ease-out both;
+
+  @keyframes hero-in {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+  }
+  @keyframes reveal-in {
+    from {
+      opacity: 0;
+      filter: blur(8px);
+      transform: translateY(22px);
+    }
+  }
+}
+
+@utility page-width {
+  width: calc(100% - 32px);
+  margin-inline: auto;
+  @variant md {
+    width: min(1240px, calc(100% - 80px));
+  }
+}
+
+/* tiñe los íconos de contacto con el color aqua */
+@utility icon-aqua {
+  filter: brightness(0) saturate(100%) invert(65%) sepia(72%) saturate(820%) hue-rotate(124deg)
+    brightness(86%) contrast(92%);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-ink;
+  }
+  h1,
+  h2,
+  h3,
+  button {
+    @apply font-display;
+  }
+  h2 {
+    @apply text-[28px] leading-[1.12] font-extrabold tracking-[-0.025em] text-night md:text-[40px];
+  }
+  p {
+    @apply leading-[1.65] text-muted;
+  }
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
