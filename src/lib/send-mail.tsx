@@ -1,5 +1,6 @@
 import "server-only";
 import { Resend } from "resend";
+import ContactNotificationEmail from "../emails/ContactNotificationEmail";
 import type { ContactData } from "./contact-schema";
 
 function requireEnv(name: string) {
@@ -15,6 +16,8 @@ export async function sendContactMail(data: ContactData) {
     to: requireEnv("CONTACT_TO_EMAIL"),
     replyTo: data.email,
     subject: `Consulta web: ${data.name}`,
+    react: <ContactNotificationEmail {...data} />,
+    // versión en texto plano para clientes que no muestran HTML
     text: [
       `Nombre: ${data.name}`,
       `Email: ${data.email}`,
