@@ -2,7 +2,7 @@
 
 import { contactSchema } from "./contact-schema";
 import { sendContactMail } from "./send-mail";
-import { verifyTurnstile } from "./verify-turnstile";
+import { verifyRecaptcha } from "./verify-recaptcha";
 
 export type ContactStatus = "idle" | "success" | "invalid" | "captcha" | "error";
 
@@ -13,8 +13,8 @@ export async function submitContact(_previous: ContactStatus, formData: FormData
   const parsed = contactSchema.safeParse(Object.fromEntries(formData));
   if (!parsed.success) return "invalid";
 
-  const token = formData.get("cf-turnstile-response");
-  if (!(await verifyTurnstile(typeof token === "string" ? token : ""))) return "captcha";
+  const token = formData.get("g-recaptcha-response");
+  if (!(await verifyRecaptcha(typeof token === "string" ? token : ""))) return "captcha";
 
   try {
     await sendContactMail(parsed.data);

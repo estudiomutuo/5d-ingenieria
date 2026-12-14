@@ -1,10 +1,10 @@
 import "server-only";
 
-const VERIFY_URL = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
+const VERIFY_URL = "https://www.google.com/recaptcha/api/siteverify";
 
-// Confirma con Cloudflare que el token del captcha es válido (cada token sirve una sola vez)
-export async function verifyTurnstile(token: string): Promise<boolean> {
-  const secret = process.env.TURNSTILE_SECRET_KEY;
+// Confirma con Google que el token del captcha es válido (cada token sirve una sola vez)
+export async function verifyRecaptcha(token: string): Promise<boolean> {
+  const secret = process.env.RECAPTCHA_SECRET_KEY;
   if (!token || !secret) return false;
 
   const response = await fetch(VERIFY_URL, {

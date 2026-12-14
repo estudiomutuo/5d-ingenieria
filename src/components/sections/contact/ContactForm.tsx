@@ -4,7 +4,7 @@ import { startTransition, useActionState, useEffect, useRef, type FormEvent } fr
 import type { ServiceLink } from "@/components/layout/types";
 import { submitContact } from "@/lib/contact-action";
 import type { Dictionary } from "@/i18n/dictionaries";
-import Turnstile from "./Turnstile";
+import Recaptcha from "./Recaptcha";
 
 type ContactFormProps = { labels: Dictionary["form"]; services: ServiceLink[] };
 
@@ -69,7 +69,7 @@ export default function ContactForm({ labels, services }: ContactFormProps) {
         className={`${fieldClass} h-40 resize-none`}
       />
 
-      <Turnstile resetKey={pending} />
+      <Recaptcha resetKey={pending} />
 
       <button
         type="submit"
