@@ -41,6 +41,8 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
       locale: lang,
       images: [{ url: "/images/og-5d.jpg", alt: meta.title }],
     },
+    // X toma la imagen de openGraph, pero sin esto la muestra chica
+    twitter: { card: "summary_large_image" },
   };
 }
 
